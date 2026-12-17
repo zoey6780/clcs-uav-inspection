@@ -1,0 +1,82 @@
+{
+  "setting": "lognormal_14_paper",
+  "archive_sha256": "f43e040e1d29c59268a435cb2393e5abdf54301d647ad4311ddf93b35144458b",
+  "modules_sha256": {
+    "clcs1214_advanced.py": "1ca97f2928dc13b7aded8ec21c3aa4387d3f4c466af76882459e731cc9f7ce99",
+    "clcs1214_advanced_report.py": "8c1be848571da88cd0e6a0805f9852b91b1e5c3a4f2c583197ad99b716e9d581",
+    "clcs1214_alns.py": "cf7cc1b93d554791f2ab1ba1a2608d2fd6ba4441ca97bdd6157ba8887958d891",
+    "clcs1214_check_figures.py": "4c2a1089938bb701680d63ef0b90a47e514790fee3aae1e7bd27ef7181f22846",
+    "clcs1214_final_package.py": "7d8704ff1aaf6d10a477d313627ee6381c069fa03b306dfb21e55c22eb17df55",
+    "clcs1214_forecast_report.py": "7d57da6fb8a08b4481a764340139cde9d92f05ea54f5416317b5a25b7e007705",
+    "clcs1214_forecast_runner.py": "11b17f972a903d29e4a53e34660af990fb5a13b26cfc09f2903aeb0be8a1f99a",
+    "clcs1214_instrumentation.py": "69cd06b11ba1fe1ccda05f51db0b1abadcd19bae8a4c9143bb4326d49667bee0",
+    "clcs1214_progress.py": "d5f839cb3cca02e106759cd532643e9b38ddb55e7c91c4e6c2ea2977d299b40b",
+    "clcs1214_rho.py": "5c07feedc7d776ee277d48746c227d070249858aab99c2fb580a035bddcb485a",
+    "clcs1214_sample_bank.py": "6b660e2562dba5813eb94f88ea6f407ca82fe54b293782e51656335475a4e388",
+    "clcs1214_statistics.py": "2c2b28a14f9fc02a2f5615f791871eb4019206a50cfe77ca657109d9d5651a99",
+    "clcs1214_supply_report.py": "90c348f33c00d2ad691bf4308cb7653ac8d334b4bf9ee6037a6089d6332e1dc0",
+    "clcs1214_supply_uncertainty.py": "7e00e834f69b9b889ccb28d68f0a36ec4140b4aa015984a0a1ed2a82ac28fda3",
+    "clcs1214_workbook_inputs.py": "5bc3b29ded417fa2fa14327a0055e7402e0bc9d148faf4b89aa2481f0b59c1b0",
+    "conventional_baseline_20261203.py": "d06175c4d5a57c915d1c988aa7ed903f3c7b0bb9b9a33b0c6fd973e82adcc81b",
+    "dual_fixed_cohort_20261202.py": "9abf12410c13ea0dc6af0c720c6d364013c9285669e3bab408bfcb23a72174ca",
+    "dual_station_trial_20261202.py": "18a91901e4b896a5c246554cdeee155c3b8fa2f3d44b674fc21f646a72ab7c06",
+    "engine_instrumented.py": "80d2a1f2afb4a111440f3eb088bd00d481ff11c5a116d187e58661bacc811e9e",
+    "fixed_cohort_job.py": "64e37a5e8f0a1bc70daeee131c9178425a229d2d5b32d189c4bbd3f8f70c235c",
+    "formal.py": "87e1a8a84c24a973ce7422ca53552d343bad1cedab8a1aada48861d9ee063ec3",
+    "formal_engine_scaled.py": "e28a027801759698198c199db7f9b872370d53b35bf6ba3a9f4d8d7bac54e2d3",
+    "fresh_validation_20261203.py": "43b3342d04a5c1a120c0a305469151e073bf4ca7f846682c410e033835a2c6ad",
+    "hybrid12_20261202.py": "ed83def7a9c5bf8e3c2668095139d1e49b84e40c27ed09731204685f4c2dcca0",
+    "patrol_order_trial_20261202.py": "0eb5544a47b0170e9112ce4252b93e691c4e93d77ca55ad7f6dbb0e09a8bf04c",
+    "s1_same_cohort_20261202.py": "90636300c7c739ed400fe1aded096014fc488dd986529a87f9752ff87da04788",
+    "scale_chunk_20261203.py": "d0f02e176e81d02ca8b48266cc199cf4c079f461ee7a13b278d672b5add5dcb3",
+    "scale_weight8_20261203.py": "031751fd5e7a69e79f8b9befa1cb87098a11f534c92dcc4519e1dd51fb2866ed",
+    "scale_weight8_resume_20261203.py": "c8610288309a0f1921de55ffe57931462b54db02982bcd2e5e6023b2847f7f1a",
+    "scaled_skeleton_job.py": "966c8d0ae5fc7b496eaca763b7fee876cbbeefc63a618ed531b338349b0d7ea0",
+    "scaled_strict_job.py": "ef8c89e1bf819d926a1ba69910b95d0d7418c4e2b908531aa214b32325e6eec2",
+    "strict_local_20261202.py": "9bbbcfa028307efbbd41374cf3f95e65f7d3c3ae93ae5f7d352322ae9416970e",
+    "supplement_20261202.py": "300906d118a186f142acc667e04b00018117535172a4dfed7770b90a89079e16"
+  },
+  "entry_sha256": "f5aacdcb95b76a4e17f7bedddf33b70f72108dade37138e7b34c5bff53ff153b",
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.4.6",
+  "scipy": "1.15.3",
+  "planning_seed_layout": 1215,
+  "planning_samples": 16,
+  "test_samples": 10,
+  "methods": {
+    "Baseline": [
+      "risk",
+      "local"
+    ],
+    "CLCS_CFA": [
+      "clcs",
+      "cfa_prediction"
+    ],
+    "ALNS_CFA": [
+      "alns",
+      "cfa_prediction"
+    ],
+    "CLCS_RHO": [
+      "clcs",
+      "rho"
+    ],
+    "ALNS_RHO": [
+      "alns",
+      "rho"
+    ]
+  },
+  "scenarios": {
+    "regular": "base",
+    "high": "heavy",
+    "concentrated": "concentrated",
+    "high_concentrated": "heavy_concentrated"
+  },
+  "planning_limit_s": 300,
+  "alns_iterations": 100,
+  "alns_evaluation_limit": 101,
+  "rho_window": 30,
+  "rho_width": 8,
+  "rho_evaluation_limit": 512,
+  "rho_time_limit_s": 0.05
+}

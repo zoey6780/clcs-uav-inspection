@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "stage": 6,
+  "smoke": false,
+  "jobs": 40,
+  "runs": 2000,
+  "failures": 180
+}

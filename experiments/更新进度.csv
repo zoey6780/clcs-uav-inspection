@@ -1,0 +1,11 @@
+﻿experiment,expected,recorded,completed,state,file
+独立测试,4800,4800,4800,complete,holdout/runs.csv
+苏州案例,200,200,200,complete,sip/runs.csv
+候选选择消融,2000,2000,2000,complete,ablation/runs.csv
+六类压力及基准,1400,1400,1400,complete,stress/runs.csv
+原地图组件,1600,1600,1600,complete,original_components.csv
+预测参数,5200,5200,5200,complete,forecast/runs.csv
+稳健性及无预算规模,19200,19200,19200,complete,publication_runs.csv
+预算及调度计时,2000,2000,1820,complete,efficiency/runs.csv
+E05供需压力,22000,22000,22000,complete,supply/E05/runs.csv
+E06整改不确定性,4000,4000,4000,complete,supply/E06/runs.csv

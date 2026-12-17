@@ -1,0 +1,234 @@
+{
+  "phase": 3,
+  "smoke": false,
+  "layouts": [
+    20290611,
+    20290612,
+    20290613,
+    20290614,
+    20290615,
+    20290616,
+    20290617,
+    20290618,
+    20290619,
+    20290620
+  ],
+  "scenarios": [
+    [
+      20290611,
+      "base"
+    ],
+    [
+      20290611,
+      "concentrated"
+    ],
+    [
+      20290611,
+      "heavy"
+    ],
+    [
+      20290611,
+      "heavy_concentrated"
+    ],
+    [
+      20290612,
+      "base"
+    ],
+    [
+      20290612,
+      "concentrated"
+    ],
+    [
+      20290612,
+      "heavy"
+    ],
+    [
+      20290612,
+      "heavy_concentrated"
+    ],
+    [
+      20290613,
+      "base"
+    ],
+    [
+      20290613,
+      "concentrated"
+    ],
+    [
+      20290613,
+      "heavy"
+    ],
+    [
+      20290613,
+      "heavy_concentrated"
+    ],
+    [
+      20290614,
+      "base"
+    ],
+    [
+      20290614,
+      "concentrated"
+    ],
+    [
+      20290614,
+      "heavy"
+    ],
+    [
+      20290614,
+      "heavy_concentrated"
+    ],
+    [
+      20290615,
+      "base"
+    ],
+    [
+      20290615,
+      "concentrated"
+    ],
+    [
+      20290615,
+      "heavy"
+    ],
+    [
+      20290615,
+      "heavy_concentrated"
+    ],
+    [
+      20290616,
+      "base"
+    ],
+    [
+      20290616,
+      "concentrated"
+    ],
+    [
+      20290616,
+      "heavy"
+    ],
+    [
+      20290616,
+      "heavy_concentrated"
+    ],
+    [
+      20290617,
+      "base"
+    ],
+    [
+      20290617,
+      "concentrated"
+    ],
+    [
+      20290617,
+      "heavy"
+    ],
+    [
+      20290617,
+      "heavy_concentrated"
+    ],
+    [
+      20290618,
+      "base"
+    ],
+    [
+      20290618,
+      "concentrated"
+    ],
+    [
+      20290618,
+      "heavy"
+    ],
+    [
+      20290618,
+      "heavy_concentrated"
+    ],
+    [
+      20290619,
+      "base"
+    ],
+    [
+      20290619,
+      "concentrated"
+    ],
+    [
+      20290619,
+      "heavy"
+    ],
+    [
+      20290619,
+      "heavy_concentrated"
+    ],
+    [
+      20290620,
+      "base"
+    ],
+    [
+      20290620,
+      "concentrated"
+    ],
+    [
+      20290620,
+      "heavy"
+    ],
+    [
+      20290620,
+      "heavy_concentrated"
+    ]
+  ],
+  "fleet_sizes": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "alphas": [
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5
+  ],
+  "sd_multipliers": [
+    0.25,
+    0.5,
+    1.0,
+    1.5,
+    2.0
+  ],
+  "evaluation_repeats": 10,
+  "e05_planning_samples": 16,
+  "forecast_weights": [
+    0,
+    1
+  ],
+  "forecast_horizon": 60,
+  "max_numeric_threads": 1,
+  "e05_initial_profiles": "archived base risk, regenerated for each balanced fleet",
+  "e05_combination_search": "unique 32 masks, alpha-specific scenarios, frozen weight8, λ=1",
+  "e06_routes": "archived frozen CLCS routes, shared across all uncertainty multipliers and both weights",
+  "e06_forecast": "conditional law uses configured multiplier and observed age/severity",
+  "e06_draws": "common standardized lognormal draw by map, scenario, point and repeat",
+  "e05_model_horizon_timeout": "stock engine simulation bound of 14 days",
+  "e06_model_horizon_timeout": "stock engine simulation bound of 14 days",
+  "source_sha256": {
+    "formal_engine_scaled.py": "e28a027801759698198c199db7f9b872370d53b35bf6ba3a9f4d8d7bac54e2d3",
+    "supplement_20261202.py": "ae8c2d24258fd29f59cd1038d2cad4c6557697b064385d8adb3c4970e4f87947",
+    "fresh_validation_20261203.py": "43b3342d04a5c1a120c0a305469151e073bf4ca7f846682c410e033835a2c6ad",
+    "scale_weight8_20261203.py": "031751fd5e7a69e79f8b9befa1cb87098a11f534c92dcc4519e1dd51fb2866ed",
+    "strict_local_20261202.py": "9bbbcfa028307efbbd41374cf3f95e65f7d3c3ae93ae5f7d352322ae9416970e",
+    "hybrid12_20261202.py": "ed83def7a9c5bf8e3c2668095139d1e49b84e40c27ed09731204685f4c2dcca0",
+    "patrol_order_trial_20261202.py": "0eb5544a47b0170e9112ce4252b93e691c4e93d77ca55ad7f6dbb0e09a8bf04c"
+  },
+  "gate_sha256": "15191b9c2936db8df0dfc912443416f6ff281ee5c05ed620e8be48478d6ab81d",
+  "routes_sha256": "d69be7db11302afee8c51e91bca6cc9c7560b9c2638b4da063b83cd92b683ec0",
+  "code_sha256": {
+    "clcs1214_supply_uncertainty.py": "7e00e834f69b9b889ccb28d68f0a36ec4140b4aa015984a0a1ed2a82ac28fda3",
+    "clcs1214_forecast_runner.py": "11b17f972a903d29e4a53e34660af990fb5a13b26cfc09f2903aeb0be8a1f99a",
+    "clcs1214_instrumentation.py": "69cd06b11ba1fe1ccda05f51db0b1abadcd19bae8a4c9143bb4326d49667bee0",
+    "clcs1214_statistics.py": "2c2b28a14f9fc02a2f5615f791871eb4019206a50cfe77ca657109d9d5651a99"
+  },
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26200-SP0"
+}

@@ -1,0 +1,13 @@
+{
+  "runs": 4800,
+  "all_completed": true,
+  "empty_station_violations": 0,
+  "executed_relocations": 14458,
+  "changed_plans": {
+    "risk": 0,
+    "nearest": 0,
+    "milp": 0,
+    "clcs": 1,
+    "alns": 38
+  }
+}

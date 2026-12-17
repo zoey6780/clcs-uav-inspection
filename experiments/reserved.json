@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "status": "reserved_only",
+  "map_generator": "original five-station CLCS map generator",
+  "tuning_map_ids": [
+    303121600,
+    303121601,
+    303121602,
+    303121603,
+    303121604,
+    303121605
+  ],
+  "independent_map_ids": [
+    303121400,
+    303121401,
+    303121402,
+    303121403,
+    303121404,
+    303121405,
+    303121406,
+    303121407,
+    303121408,
+    303121409
+  ],
+  "scenarios": [
+    "base",
+    "heavy",
+    "concentrated",
+    "heavy_concentrated"
+  ],
+  "repeats_per_map_and_scenario": 10,
+  "rho_window_calibration": {
+    "candidates_minutes": [
+      30,
+      60,
+      90
+    ],
+    "objective": "mean_fleet_sortie_minutes + 8 * mean_closed_loop_completion_minutes",
+    "tie_rule": "choose the shorter window after an exact objective tie"
+  },
+  "simulation_has_started": false
+}

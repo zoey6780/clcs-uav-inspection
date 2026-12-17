@@ -1,0 +1,17 @@
+{
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+  "logical_processors": 14,
+  "numpy": "2.4.6",
+  "scipy": "1.15.3",
+  "workers_per_parallel_batch": 4,
+  "max_simultaneous_worker_processes": 12,
+  "numerical_threads": 1,
+  "rule": "retain at least one assigned UAV at every station; last UAV may assist only if it returns",
+  "paper_modified": false,
+  "reference_archives": {
+    "SIP_transfer.zip": "f43e040e1d29c59268a435cb2393e5abdf54301d647ad4311ddf93b35144458b",
+    "main_reference.zip": "7d953532e4dcb35b1c32b2826ccf26d05b44ad43602dbc0e2ca20223f0d72a71"
+  }
+}

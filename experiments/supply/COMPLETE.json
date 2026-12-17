@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "smoke": false,
+  "E05_runs": 22000,
+  "E06_runs": 4000,
+  "E05_checkpoints": 1100,
+  "E06_checkpoints": 200
+}

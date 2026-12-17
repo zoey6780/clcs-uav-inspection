@@ -1,0 +1,743 @@
+{
+  "stage": 6,
+  "smoke": false,
+  "rhos": 30,
+  "requests": [
+    {
+      "stage": 6,
+      "layout": 20290611,
+      "scenario": "base",
+      "size": 5,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290611,
+      "scenario": "heavy",
+      "size": 5,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290612,
+      "scenario": "base",
+      "size": 5,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290612,
+      "scenario": "heavy",
+      "size": 5,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290613,
+      "scenario": "base",
+      "size": 5,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290613,
+      "scenario": "heavy",
+      "size": 5,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290614,
+      "scenario": "base",
+      "size": 5,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290614,
+      "scenario": "heavy",
+      "size": 5,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290615,
+      "scenario": "base",
+      "size": 5,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290615,
+      "scenario": "heavy",
+      "size": 5,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290611,
+      "scenario": "base",
+      "size": 6,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290611,
+      "scenario": "heavy",
+      "size": 6,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290612,
+      "scenario": "base",
+      "size": 6,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290612,
+      "scenario": "heavy",
+      "size": 6,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290613,
+      "scenario": "base",
+      "size": 6,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290613,
+      "scenario": "heavy",
+      "size": 6,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290614,
+      "scenario": "base",
+      "size": 6,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290614,
+      "scenario": "heavy",
+      "size": 6,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290615,
+      "scenario": "base",
+      "size": 6,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290615,
+      "scenario": "heavy",
+      "size": 6,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290611,
+      "scenario": "base",
+      "size": 8,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290611,
+      "scenario": "heavy",
+      "size": 8,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290612,
+      "scenario": "base",
+      "size": 8,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290612,
+      "scenario": "heavy",
+      "size": 8,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290613,
+      "scenario": "base",
+      "size": 8,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290613,
+      "scenario": "heavy",
+      "size": 8,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290614,
+      "scenario": "base",
+      "size": 8,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290614,
+      "scenario": "heavy",
+      "size": 8,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290615,
+      "scenario": "base",
+      "size": 8,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290615,
+      "scenario": "heavy",
+      "size": 8,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290611,
+      "scenario": "base",
+      "size": 10,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290611,
+      "scenario": "heavy",
+      "size": 10,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290612,
+      "scenario": "base",
+      "size": 10,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290612,
+      "scenario": "heavy",
+      "size": 10,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290613,
+      "scenario": "base",
+      "size": 10,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290613,
+      "scenario": "heavy",
+      "size": 10,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290614,
+      "scenario": "base",
+      "size": 10,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290614,
+      "scenario": "heavy",
+      "size": 10,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290615,
+      "scenario": "base",
+      "size": 10,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    },
+    {
+      "stage": 6,
+      "layout": 20290615,
+      "scenario": "heavy",
+      "size": 10,
+      "partition": "development",
+      "arms": [
+        "A",
+        "E",
+        "RHO",
+        "J",
+        "L"
+      ],
+      "repeats": 10,
+      "smoke": false,
+      "selected": 30,
+      "historical_route": null
+    }
+  ],
+  "python": "3.13.17",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "hardware": "Intel64 Family 6 Model 197 Stepping 2, GenuineIntel",
+  "cpu": null,
+  "ram": null,
+  "solver": "SciPy milp (HiGHS)",
+  "planning_time_limit": 300,
+  "alns_objective_limit": 101,
+  "threads": 1,
+  "workers": 1,
+  "hashes": {
+    "clcs1214_advanced.py": "1ca97f2928dc13b7aded8ec21c3aa4387d3f4c466af76882459e731cc9f7ce99",
+    "clcs1214_alns.py": "cf7cc1b93d554791f2ab1ba1a2608d2fd6ba4441ca97bdd6157ba8887958d891",
+    "clcs1214_rho.py": "5c07feedc7d776ee277d48746c227d070249858aab99c2fb580a035bddcb485a",
+    "clcs1214_instrumentation.py": "69cd06b11ba1fe1ccda05f51db0b1abadcd19bae8a4c9143bb4326d49667bee0"
+  }
+}

@@ -1,0 +1,4 @@
+﻿layout,size,scenario,iteration,objective_evaluations,current_objective,best_objective,seconds,proposal_objective,destroy,repair,removed,accepted,cached,temperature
+303121999,5,base,0,1,1759.0964729293983,1759.0964729293983,0.006809599930420518,,,,,,,
+303121999,5,base,1,2,1711.2955447088757,1711.2955447088757,0.02281949995085597,1711.2955447088757,High-Risk Removal,Regret-2 Insertion,17,True,False,52.772894187881946
+303121999,5,base,2,3,1715.8282706747773,1711.2955447088757,0.035377199994400144,1715.8282706747773,High-Risk Removal,Minimum Incremental Cost Insertion,17,True,False,51.189707362245485

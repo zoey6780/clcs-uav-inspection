@@ -1,0 +1,14 @@
+{
+  "source": "https://doi.org/10.5281/zenodo.6726991",
+  "file": "thiago-a-rod-drone_energy_consumption-3d27ac9/data/predictions_cruise.csv",
+  "archive_md5": "f82969b6dfc3e433c1d074d1b1ed31e0",
+  "cruise_points": 34344,
+  "flights": 68,
+  "q25_w": 472.54236724476607,
+  "median_w": 515.0310221026007,
+  "q75_w": 541.4272236675114,
+  "q25_model_rate": 1.8350054539069287,
+  "median_model_rate": 2.0,
+  "q75_model_rate": 2.1025033461368943,
+  "interpretation": "Relative per-flight cruise-power dispersion. The legacy model rate of 2 units/min is the anchor; no absolute battery energy or charging scale is inferred."
+}

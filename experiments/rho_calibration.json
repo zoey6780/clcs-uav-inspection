@@ -1,0 +1,10 @@
+{
+  "selected": 30,
+  "objective_by_window": {
+    "30": 1713.0424338980629,
+    "60": 1713.0994477980348,
+    "90": 1713.1269621719318
+  },
+  "source_partition": "tuning",
+  "tie_rule": "shortest window"
+}
