@@ -1,0 +1,30 @@
+{
+  "experiment": "E1a risk weighted initial protection",
+  "layout": 20290611,
+  "scenario": "heavy_concentrated",
+  "seeds": [
+    992100,
+    992101,
+    992102,
+    992103,
+    992104,
+    992105,
+    992106,
+    992107,
+    992108,
+    992109
+  ],
+  "routes": "experiments/ablation/selected_routes.csv",
+  "planning": "unchanged; no replanning",
+  "changed": "CFA delay term uses p_i / p_bar with p_bar=0.13",
+  "risk_probabilities": {
+    "high": 0.3,
+    "medium": 0.15,
+    "low": 0.05
+  },
+  "e0_source": "experiments/original_components.csv clcs rows",
+  "source_sha256": "e28a027801759698198c199db7f9b872370d53b35bf6ba3a9f4d8d7bac54e2d3",
+  "python": "3.13.17 (tags/v3.13.17:64e080d, Oct 21 2026, 14:08:53) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "generated_at": "2026-12-17T10:14:24+0800"
+}
